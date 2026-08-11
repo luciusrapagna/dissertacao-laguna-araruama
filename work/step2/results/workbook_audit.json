@@ -1,0 +1,767 @@
+{
+  "source_file": "C:\\Users\\LUCIANO\\Documents\\Pesquisa\\Dissertação Daniel\\base_lagoa_araruama_2012_2025_com_ph_nutrientes.xlsx",
+  "size_bytes": 28468,
+  "sha256": "9028cd8c04722bd2e901b13b1ba9274c22bf775400a1ecd595e8ca3d62620e45",
+  "sheets": {
+    "Base_monitoramento": {
+      "max_row": null,
+      "max_column": null,
+      "nonempty_data_rows": 260,
+      "headers": [
+        "Periodo",
+        "Ano",
+        "Data",
+        "Area",
+        "Estacao",
+        "pH",
+        "NH4_mg_L",
+        "NO2_mg_L",
+        "NO3_mg_L",
+        "PT_mg_L",
+        "OD_mg_L",
+        "Indicador_microbiologico",
+        "Microbiologia_NMP_100mL",
+        "Fitoplancton_Shannon",
+        "IQA_CCME_ponto",
+        "IQA_CCME_area",
+        "Fonte",
+        "Observacoes"
+      ],
+      "formula_count": 0,
+      "formula_examples": [],
+      "special_value_counts": {
+        "NO2_mg_L": 189,
+        "NH4_mg_L": 174,
+        "Microbiologia_NMP_100mL": 181,
+        "NO3_mg_L": 79,
+        "PT_mg_L": 23,
+        "OD_mg_L": 1
+      }
+    },
+    "Cobertura_temporal": {
+      "max_row": null,
+      "max_column": null,
+      "nonempty_data_rows": 20,
+      "headers": [
+        "Ano",
+        "Cobertura atual",
+        "Dados de qualidade disponíveis",
+        "Escala temporal",
+        "Fonte atual",
+        "Nota"
+      ],
+      "formula_count": 0,
+      "formula_examples": [],
+      "special_value_counts": {}
+    },
+    "Dicionario": {
+      "max_row": null,
+      "max_column": null,
+      "nonempty_data_rows": 18,
+      "headers": [
+        "Campo",
+        "Descrição",
+        "Unidade/nota"
+      ],
+      "formula_count": 0,
+      "formula_examples": [],
+      "special_value_counts": {}
+    },
+    "IQA_areas": {
+      "max_row": null,
+      "max_column": null,
+      "nonempty_data_rows": 9,
+      "headers": [
+        "Area",
+        "2012-2013",
+        "2014-2015",
+        "2018-2019",
+        "Media_2012_2019",
+        null,
+        "Area",
+        "IQA_2025"
+      ],
+      "formula_count": 0,
+      "formula_examples": [],
+      "special_value_counts": {}
+    },
+    "IQA_2012_2025": {
+      "max_row": null,
+      "max_column": null,
+      "nonempty_data_rows": 9,
+      "headers": [
+        "Area",
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "Observação"
+      ],
+      "formula_count": 0,
+      "formula_examples": [],
+      "special_value_counts": {}
+    }
+  },
+  "base_monitoramento": {
+    "record_count": 260,
+    "stations_count": 24,
+    "stations": [
+      "EA0001",
+      "EA0003",
+      "EA0005",
+      "EA0007",
+      "EA0009",
+      "EA0013",
+      "EA0014",
+      "EA0016",
+      "EA0020",
+      "EA0022",
+      "EA0025",
+      "EA0030",
+      "EA0033",
+      "EA0034",
+      "EA0035",
+      "EA0038",
+      "EA0040",
+      "EA0042",
+      "EA0043",
+      "EA0046",
+      "EA0047",
+      "EA0048",
+      "EA0050",
+      "EA0052"
+    ],
+    "areas": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "first_date": "2012-04-24",
+    "last_date": "2025-09-25",
+    "unique_dates": 22,
+    "period_counts": {
+      "2012-2013": 61,
+      "2014-2015": 44,
+      "2018-2019": 69,
+      "2025": 86
+    },
+    "year_counts": {
+      "2012": 28,
+      "2013": 33,
+      "2014": 24,
+      "2015": 20,
+      "2018": 24,
+      "2019": 45,
+      "2025": 86
+    },
+    "missing_counts": {
+      "Periodo": 0,
+      "Ano": 0,
+      "Data": 0,
+      "Area": 0,
+      "Estacao": 0,
+      "pH": 0,
+      "NH4_mg_L": 0,
+      "NO2_mg_L": 36,
+      "NO3_mg_L": 36,
+      "PT_mg_L": 0,
+      "OD_mg_L": 5,
+      "Indicador_microbiologico": 0,
+      "Microbiologia_NMP_100mL": 1,
+      "Fitoplancton_Shannon": 260,
+      "IQA_CCME_ponto": 242,
+      "IQA_CCME_area": 3,
+      "Fonte": 0,
+      "Observacoes": 0
+    },
+    "exact_duplicate_groups": 0,
+    "exact_duplicate_extra_rows": 0,
+    "duplicate_key_groups": 0,
+    "duplicate_key_examples": [],
+    "station_summary": [
+      {
+        "station_original": "EA0001",
+        "station_normalized_candidate": "EA0001",
+        "areas": [
+          1
+        ],
+        "first_date": "2012-04-25",
+        "last_date": "2025-09-25",
+        "rows": 12,
+        "unique_dates": 12,
+        "periods": [
+          "2012-2013",
+          "2014-2015",
+          "2018-2019",
+          "2025"
+        ]
+      },
+      {
+        "station_original": "EA0003",
+        "station_normalized_candidate": "EA0003",
+        "areas": [
+          1
+        ],
+        "first_date": "2012-04-25",
+        "last_date": "2025-09-25",
+        "rows": 11,
+        "unique_dates": 11,
+        "periods": [
+          "2012-2013",
+          "2014-2015",
+          "2018-2019",
+          "2025"
+        ]
+      },
+      {
+        "station_original": "EA0005",
+        "station_normalized_candidate": "EA0005",
+        "areas": [
+          2
+        ],
+        "first_date": "2012-04-25",
+        "last_date": "2025-09-25",
+        "rows": 12,
+        "unique_dates": 12,
+        "periods": [
+          "2012-2013",
+          "2014-2015",
+          "2018-2019",
+          "2025"
+        ]
+      },
+      {
+        "station_original": "EA0007",
+        "station_normalized_candidate": "EA0007",
+        "areas": [
+          2
+        ],
+        "first_date": "2012-04-25",
+        "last_date": "2025-09-25",
+        "rows": 10,
+        "unique_dates": 10,
+        "periods": [
+          "2012-2013",
+          "2014-2015",
+          "2018-2019",
+          "2025"
+        ]
+      },
+      {
+        "station_original": "EA0009",
+        "station_normalized_candidate": "EA0009",
+        "areas": [
+          3
+        ],
+        "first_date": "2012-04-25",
+        "last_date": "2025-09-25",
+        "rows": 13,
+        "unique_dates": 13,
+        "periods": [
+          "2012-2013",
+          "2014-2015",
+          "2018-2019",
+          "2025"
+        ]
+      },
+      {
+        "station_original": "EA0013",
+        "station_normalized_candidate": "EA0013",
+        "areas": [
+          3
+        ],
+        "first_date": "2012-04-25",
+        "last_date": "2025-09-25",
+        "rows": 12,
+        "unique_dates": 12,
+        "periods": [
+          "2012-2013",
+          "2014-2015",
+          "2018-2019",
+          "2025"
+        ]
+      },
+      {
+        "station_original": "EA0014",
+        "station_normalized_candidate": "EA0014",
+        "areas": [
+          4
+        ],
+        "first_date": "2012-04-24",
+        "last_date": "2025-09-25",
+        "rows": 12,
+        "unique_dates": 12,
+        "periods": [
+          "2012-2013",
+          "2014-2015",
+          "2018-2019",
+          "2025"
+        ]
+      },
+      {
+        "station_original": "EA0016",
+        "station_normalized_candidate": "EA0016",
+        "areas": [
+          4
+        ],
+        "first_date": "2012-04-24",
+        "last_date": "2025-09-25",
+        "rows": 14,
+        "unique_dates": 14,
+        "periods": [
+          "2012-2013",
+          "2014-2015",
+          "2018-2019",
+          "2025"
+        ]
+      },
+      {
+        "station_original": "EA0020",
+        "station_normalized_candidate": "EA0020",
+        "areas": [
+          5
+        ],
+        "first_date": "2012-04-24",
+        "last_date": "2025-09-25",
+        "rows": 13,
+        "unique_dates": 13,
+        "periods": [
+          "2012-2013",
+          "2014-2015",
+          "2018-2019",
+          "2025"
+        ]
+      },
+      {
+        "station_original": "EA0022",
+        "station_normalized_candidate": "EA0022",
+        "areas": [
+          5
+        ],
+        "first_date": "2012-04-24",
+        "last_date": "2025-09-25",
+        "rows": 13,
+        "unique_dates": 13,
+        "periods": [
+          "2012-2013",
+          "2014-2015",
+          "2018-2019",
+          "2025"
+        ]
+      },
+      {
+        "station_original": "EA0025",
+        "station_normalized_candidate": "EA0025",
+        "areas": [
+          5
+        ],
+        "first_date": "2012-08-07",
+        "last_date": "2025-09-25",
+        "rows": 13,
+        "unique_dates": 13,
+        "periods": [
+          "2012-2013",
+          "2014-2015",
+          "2018-2019",
+          "2025"
+        ]
+      },
+      {
+        "station_original": "EA0030",
+        "station_normalized_candidate": "EA0030",
+        "areas": [
+          6
+        ],
+        "first_date": "2013-06-26",
+        "last_date": "2025-09-25",
+        "rows": 10,
+        "unique_dates": 10,
+        "periods": [
+          "2012-2013",
+          "2014-2015",
+          "2018-2019",
+          "2025"
+        ]
+      },
+      {
+        "station_original": "EA0033",
+        "station_normalized_candidate": "EA0033",
+        "areas": [
+          7
+        ],
+        "first_date": "2014-02-19",
+        "last_date": "2025-09-24",
+        "rows": 8,
+        "unique_dates": 8,
+        "periods": [
+          "2014-2015",
+          "2018-2019",
+          "2025"
+        ]
+      },
+      {
+        "station_original": "EA0034",
+        "station_normalized_candidate": "EA0034",
+        "areas": [
+          7
+        ],
+        "first_date": "2014-02-19",
+        "last_date": "2025-09-24",
+        "rows": 8,
+        "unique_dates": 8,
+        "periods": [
+          "2014-2015",
+          "2018-2019",
+          "2025"
+        ]
+      },
+      {
+        "station_original": "EA0035",
+        "station_normalized_candidate": "EA0035",
+        "areas": [
+          7
+        ],
+        "first_date": "2012-08-21",
+        "last_date": "2025-09-24",
+        "rows": 11,
+        "unique_dates": 11,
+        "periods": [
+          "2012-2013",
+          "2014-2015",
+          "2018-2019",
+          "2025"
+        ]
+      },
+      {
+        "station_original": "EA0038",
+        "station_normalized_candidate": "EA0038",
+        "areas": [
+          6
+        ],
+        "first_date": "2013-06-26",
+        "last_date": "2025-09-24",
+        "rows": 10,
+        "unique_dates": 10,
+        "periods": [
+          "2012-2013",
+          "2014-2015",
+          "2018-2019",
+          "2025"
+        ]
+      },
+      {
+        "station_original": "EA0040",
+        "station_normalized_candidate": "EA0040",
+        "areas": [
+          6
+        ],
+        "first_date": "2013-06-26",
+        "last_date": "2025-09-24",
+        "rows": 9,
+        "unique_dates": 9,
+        "periods": [
+          "2012-2013",
+          "2014-2015",
+          "2018-2019",
+          "2025"
+        ]
+      },
+      {
+        "station_original": "EA0042",
+        "station_normalized_candidate": "EA0042",
+        "areas": [
+          8
+        ],
+        "first_date": "2012-08-21",
+        "last_date": "2025-09-24",
+        "rows": 9,
+        "unique_dates": 9,
+        "periods": [
+          "2012-2013",
+          "2014-2015",
+          "2018-2019",
+          "2025"
+        ]
+      },
+      {
+        "station_original": "EA0043",
+        "station_normalized_candidate": "EA0043",
+        "areas": [
+          8
+        ],
+        "first_date": "2012-08-21",
+        "last_date": "2025-09-24",
+        "rows": 10,
+        "unique_dates": 10,
+        "periods": [
+          "2012-2013",
+          "2014-2015",
+          "2018-2019",
+          "2025"
+        ]
+      },
+      {
+        "station_original": "EA0046",
+        "station_normalized_candidate": "EA0046",
+        "areas": [
+          8
+        ],
+        "first_date": "2012-08-21",
+        "last_date": "2025-09-24",
+        "rows": 10,
+        "unique_dates": 10,
+        "periods": [
+          "2012-2013",
+          "2014-2015",
+          "2018-2019",
+          "2025"
+        ]
+      },
+      {
+        "station_original": "EA0047",
+        "station_normalized_candidate": "EA0047",
+        "areas": [
+          9
+        ],
+        "first_date": "2012-08-21",
+        "last_date": "2025-09-24",
+        "rows": 9,
+        "unique_dates": 9,
+        "periods": [
+          "2012-2013",
+          "2014-2015",
+          "2018-2019",
+          "2025"
+        ]
+      },
+      {
+        "station_original": "EA0048",
+        "station_normalized_candidate": "EA0048",
+        "areas": [
+          9
+        ],
+        "first_date": "2012-08-21",
+        "last_date": "2025-09-24",
+        "rows": 11,
+        "unique_dates": 11,
+        "periods": [
+          "2012-2013",
+          "2014-2015",
+          "2018-2019",
+          "2025"
+        ]
+      },
+      {
+        "station_original": "EA0050",
+        "station_normalized_candidate": "EA0050",
+        "areas": [
+          9
+        ],
+        "first_date": "2012-08-21",
+        "last_date": "2025-09-24",
+        "rows": 10,
+        "unique_dates": 10,
+        "periods": [
+          "2012-2013",
+          "2014-2015",
+          "2018-2019",
+          "2025"
+        ]
+      },
+      {
+        "station_original": "EA0052",
+        "station_normalized_candidate": "EA0052",
+        "areas": [
+          9
+        ],
+        "first_date": "2013-06-26",
+        "last_date": "2025-09-24",
+        "rows": 10,
+        "unique_dates": 10,
+        "periods": [
+          "2012-2013",
+          "2014-2015",
+          "2018-2019",
+          "2025"
+        ]
+      }
+    ],
+    "parameter_summary": [
+      {
+        "field": "pH",
+        "observations_nonmissing": 260,
+        "missing": 0,
+        "numeric_count": 260,
+        "censored_or_special_count": 0,
+        "special_values": {},
+        "numeric_min": 6.9,
+        "numeric_max": 8.9,
+        "stations": 24,
+        "first_date": "2012-04-24T00:00:00",
+        "last_date": "2025-09-25T00:00:00"
+      },
+      {
+        "field": "NH4_mg_L",
+        "observations_nonmissing": 260,
+        "missing": 0,
+        "numeric_count": 86,
+        "censored_or_special_count": 174,
+        "special_values": {
+          "<0,01": 8,
+          "<0,10": 146,
+          "<1,10": 1,
+          "<0,14": 19
+        },
+        "numeric_min": 0.03,
+        "numeric_max": 1.57,
+        "stations": 24,
+        "first_date": "2012-04-24T00:00:00",
+        "last_date": "2025-09-25T00:00:00"
+      },
+      {
+        "field": "NO2_mg_L",
+        "observations_nonmissing": 224,
+        "missing": 36,
+        "numeric_count": 35,
+        "censored_or_special_count": 189,
+        "special_values": {
+          "<0,01": 130,
+          "<0,00": 18,
+          "<0,03": 23,
+          "<0,02": 18
+        },
+        "numeric_min": 0.01,
+        "numeric_max": 0.1,
+        "stations": 24,
+        "first_date": "2012-04-24T00:00:00",
+        "last_date": "2025-09-25T00:00:00"
+      },
+      {
+        "field": "NO3_mg_L",
+        "observations_nonmissing": 224,
+        "missing": 36,
+        "numeric_count": 145,
+        "censored_or_special_count": 79,
+        "special_values": {
+          "<0,01": 48,
+          "<0,03": 23,
+          "<0,02": 8
+        },
+        "numeric_min": 0.01,
+        "numeric_max": 25.42,
+        "stations": 24,
+        "first_date": "2012-04-24T00:00:00",
+        "last_date": "2025-09-25T00:00:00"
+      },
+      {
+        "field": "PT_mg_L",
+        "observations_nonmissing": 260,
+        "missing": 0,
+        "numeric_count": 237,
+        "censored_or_special_count": 23,
+        "special_values": {
+          "<0,01": 20,
+          "<0,02": 3
+        },
+        "numeric_min": 0.01,
+        "numeric_max": 0.28,
+        "stations": 24,
+        "first_date": "2012-04-24T00:00:00",
+        "last_date": "2025-09-25T00:00:00"
+      },
+      {
+        "field": "OD_mg_L",
+        "observations_nonmissing": 255,
+        "missing": 5,
+        "numeric_count": 254,
+        "censored_or_special_count": 1,
+        "special_values": {
+          "<5,8": 1
+        },
+        "numeric_min": 2.0,
+        "numeric_max": 20.0,
+        "stations": 24,
+        "first_date": "2012-04-24T00:00:00",
+        "last_date": "2025-09-25T00:00:00"
+      },
+      {
+        "field": "Microbiologia_NMP_100mL",
+        "observations_nonmissing": 259,
+        "missing": 1,
+        "numeric_count": 78,
+        "censored_or_special_count": 181,
+        "special_values": {
+          "<18": 21,
+          "<23": 19,
+          "<10": 141
+        },
+        "numeric_min": 1.3,
+        "numeric_max": 520.0,
+        "stations": 24,
+        "first_date": "2012-04-24T00:00:00",
+        "last_date": "2025-09-25T00:00:00"
+      },
+      {
+        "field": "Fitoplancton_Shannon",
+        "observations_nonmissing": 0,
+        "missing": 260,
+        "numeric_count": 0,
+        "censored_or_special_count": 0,
+        "special_values": {},
+        "numeric_min": null,
+        "numeric_max": null,
+        "stations": 0,
+        "first_date": null,
+        "last_date": null
+      },
+      {
+        "field": "IQA_CCME_ponto",
+        "observations_nonmissing": 18,
+        "missing": 242,
+        "numeric_count": 18,
+        "censored_or_special_count": 0,
+        "special_values": {},
+        "numeric_min": 38.5,
+        "numeric_max": 80.1,
+        "stations": 18,
+        "first_date": "2025-07-01T00:00:00",
+        "last_date": "2025-07-02T00:00:00"
+      },
+      {
+        "field": "IQA_CCME_area",
+        "observations_nonmissing": 257,
+        "missing": 3,
+        "numeric_count": 257,
+        "censored_or_special_count": 0,
+        "special_values": {},
+        "numeric_min": 45.2,
+        "numeric_max": 89.7,
+        "stations": 24,
+        "first_date": "2012-04-24T00:00:00",
+        "last_date": "2025-09-25T00:00:00"
+      }
+    ],
+    "validation": {
+      "year_date_mismatches": 0,
+      "invalid_station_format": 0,
+      "invalid_area": 0,
+      "missing_source": 0
+    }
+  }
+}

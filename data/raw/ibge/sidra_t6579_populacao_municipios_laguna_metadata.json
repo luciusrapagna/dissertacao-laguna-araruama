@@ -1,0 +1,29 @@
+{
+  "fonte": "IBGE - SIDRA - Estimativas de População",
+  "tabela": "6579",
+  "variavel": "9324",
+  "endpoint": "https://apisidra.ibge.gov.br/values/t/6579/n6/3300209,3300704,3301876,3305208/p/all/v/9324?formato=json",
+  "consultado_em_utc": "2026-08-11T17:59:46.289646+00:00",
+  "municipios": {
+    "3300209": "Araruama",
+    "3300704": "Cabo Frio",
+    "3301876": "Iguaba Grande",
+    "3305208": "São Pedro da Aldeia"
+  },
+  "periodo_solicitado": "2012-2025",
+  "linhas_processadas": 48,
+  "cabecalho_resposta": {
+    "NC": "Nível Territorial (Código)",
+    "NN": "Nível Territorial",
+    "MC": "Unidade de Medida (Código)",
+    "MN": "Unidade de Medida",
+    "V": "Valor",
+    "D1C": "Município (Código)",
+    "D1N": "Município",
+    "D2C": "Ano (Código)",
+    "D2N": "Ano",
+    "D3C": "Variável (Código)",
+    "D3N": "Variável"
+  },
+  "nota_territorial": "Seleção preliminar de municípios diretamente lindeiros à laguna. Não equivale à delimitação definitiva da bacia hidrográfica."
+}

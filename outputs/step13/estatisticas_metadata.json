@@ -1,0 +1,14 @@
+{
+  "input": "C:\\Users\\LUCIANO\\Documents\\ChatGPT\\DISSERTAÇÃO - DANIEL\\outputs\\step11\\integracao_ibge_populacao_saneamento_qualidade_agua.xlsx",
+  "n_registros": 791,
+  "n_observados": 721,
+  "parametros": [
+    "pH",
+    "Oxigenio_dissolvido",
+    "Fosforo_total",
+    "Nitrato",
+    "Nitrogenio_amoniacal"
+  ],
+  "nota": "Analises primarias observadas; tendencias com efeitos fixos de estacao e EP agrupado por estacao; BH entre parametros.",
+  "nitrato_2015_registros": 8
+}

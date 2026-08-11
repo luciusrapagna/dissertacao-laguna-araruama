@@ -1,0 +1,17 @@
+﻿parameter_standard,cenario,n,n_estacoes,beta_ano,ci95_inf,ci95_sup,p,escala,convergiu,p_ajustado_BH,interpretacao
+pH,observado,217,19,0.0010585209102183715,-0.005224596367632373,0.007341638188069116,0.7412515481855498,adimensional por ano,True,0.7412515481855498,sem evidencia apos BH
+pH,sem_outliers,200,19,-0.004401632973304153,-0.01052125444279087,0.001717988496182564,0.15861806522763267,adimensional por ano,True,,analise de sensibilidade
+pH,substituicao_L2,217,19,0.0010585209102183715,-0.005224596367632373,0.007341638188069116,0.7412515481855498,adimensional por ano,True,,analise de sensibilidade
+Oxigenio_dissolvido,observado,212,19,-0.013719191109594298,-0.06402626248347165,0.03658788026428305,0.5929957756465978,mg/L por ano,True,0.7412515481855498,sem evidencia apos BH
+Oxigenio_dissolvido,sem_outliers,198,19,0.014384499128076373,-0.013707770823167988,0.042476769079320735,0.31557663661084134,mg/L por ano,True,,analise de sensibilidade
+Oxigenio_dissolvido,substituicao_L2,212,19,-0.013719191109594298,-0.06402626248347165,0.03658788026428305,0.5929957756465978,mg/L por ano,True,,analise de sensibilidade
+Fosforo_total,observado,198,19,-0.0018775137278560265,-0.0029588111766338824,-0.0007962162790781705,0.0006660425717410833,log(1+x) por ano,True,0.0026641702869643334,evidencia de tendencia apos BH
+Fosforo_total,sem_outliers,190,19,-0.0013177487227604178,-0.002074288928247639,-0.0005612085172731968,0.0006404398175348137,log(1+x) por ano,True,,analise de sensibilidade
+Fosforo_total,substituicao_L2,217,19,-0.0021974984101838647,-0.003218207982388582,-0.0011767888379791472,2.4470251610094004e-05,log(1+x) por ano,True,,analise de sensibilidade
+Nitrato,observado,77,10,0.004182136919810409,-0.006882271063627889,0.015246544903248706,0.458796940717891,log(1+x) por ano,True,0.7412515481855498,sem evidencia apos BH
+Nitrato,sem_outliers,67,10,0.005158949511344978,0.0031552568832367172,0.007162642139453239,4.503055074142946e-07,log(1+x) por ano,True,,analise de sensibilidade
+Nitrato,substituicao_L2,109,10,-0.010374195354645222,-0.017875568533785427,-0.002872822175505018,0.006716626067322413,log(1+x) por ano,True,,analise de sensibilidade
+Nitrato,sem_2015,69,10,0.008025229360705979,0.004830662300093895,0.011219796421318063,8.491339070446253e-07,log(1+x) por ano,True,,analise de sensibilidade
+Nitrogenio_amoniacal,observado,17,3,,,,,nao estimado,False,,sem evidencia apos BH
+Nitrogenio_amoniacal,sem_outliers,12,3,,,,,nao estimado,False,,analise de sensibilidade
+Nitrogenio_amoniacal,substituicao_L2,36,3,,,,,nao estimado,False,,analise de sensibilidade

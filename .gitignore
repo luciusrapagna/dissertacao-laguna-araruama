@@ -1,0 +1,15 @@
+.venv/
+node_modules/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+Thumbs.db
+
+# Arquivos auxiliares gerados apenas para inspeção local
+*.inspect.ndjson
+outputs/**/rendered/page-*.png
+
+# Arquivos temporários de aplicativos Office
+~$*.docx
+~$*.xlsx

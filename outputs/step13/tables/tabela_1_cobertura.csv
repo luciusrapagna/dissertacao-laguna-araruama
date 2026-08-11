@@ -1,0 +1,6 @@
+﻿parameter_standard,n_registros,n_observados,n_censurados,percentual_censurado,n_estacoes,n_anos,primeiro_ano,ultimo_ano,uso_inferencial
+Fosforo_total,217,198,19,0.08755760368663594,19,7,2012,2025,principal
+Nitrato,109,77,32,0.29357798165137616,10,7,2012,2025,exploratorio/sensibilidade
+Nitrogenio_amoniacal,36,17,19,0.5277777777777778,3,7,2012,2025,somente descritivo
+Oxigenio_dissolvido,212,212,0,0.0,19,7,2012,2025,principal
+pH,217,217,0,0.0,19,7,2012,2025,principal

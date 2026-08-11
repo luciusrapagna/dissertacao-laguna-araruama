@@ -1,0 +1,6 @@
+﻿parameter_standard,n_estacoes,n_areas,H_Kruskal,p,p_ajustado_BH,nota
+pH,19,8,13.862135581313652,0.05368844377857499,0.10737688755714998,Teste sobre medianas por estacao; exploratorio.
+Oxigenio_dissolvido,19,8,10.896417445482868,0.1432014953568874,0.1489540067114204,Teste sobre medianas por estacao; exploratorio.
+Fosforo_total,19,8,13.889880952380958,0.0531749501579704,0.10737688755714998,Teste sobre medianas por estacao; exploratorio.
+Nitrato,10,4,5.333333333333329,0.1489540067114204,0.1489540067114204,Teste sobre medianas por estacao; exploratorio.
+Nitrogenio_amoniacal,3,1,,,,Teste sobre medianas por estacao; exploratorio.

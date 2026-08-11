@@ -1,0 +1,55 @@
+{
+  "consultado_em_utc": "2026-08-11T18:08:31.992653+00:00",
+  "consultas": {
+    "2010": {
+      "tabela": "1394",
+      "endpoint": "https://apisidra.ibge.gov.br/values/t/1394/n6/3300209,3300704,3301876,3305208/p/all/v/all/c1/0/c458/0/c125/0/c63/0/c11558/all?formato=json",
+      "arquivo": "C:\\Users\\LUCIANO\\Documents\\ChatGPT\\DISSERTAÇÃO - DANIEL\\data\\raw\\ibge\\sidra_t1394_esgotamento_2010.json",
+      "linhas_incluindo_cabecalho": 65,
+      "cabecalho": {
+        "NC": "Nível Territorial (Código)",
+        "NN": "Nível Territorial",
+        "MC": "Unidade de Medida (Código)",
+        "MN": "Unidade de Medida",
+        "V": "Valor",
+        "D1C": "Município (Código)",
+        "D1N": "Município",
+        "D2C": "Ano (Código)",
+        "D2N": "Ano",
+        "D3C": "Variável (Código)",
+        "D3N": "Variável",
+        "D4C": "Situação do domicílio (Código)",
+        "D4N": "Situação do domicílio",
+        "D5C": "Existência de banheiro ou sanitário e número de banheiros de uso exclusivo do domicílio (Código)",
+        "D5N": "Existência de banheiro ou sanitário e número de banheiros de uso exclusivo do domicílio",
+        "D6C": "Tipo de domicílio (Código)",
+        "D6N": "Tipo de domicílio",
+        "D7C": "Condição de ocupação do domicílio (Código)",
+        "D7N": "Condição de ocupação do domicílio",
+        "D8C": "Tipo de esgotamento sanitário (Código)",
+        "D8N": "Tipo de esgotamento sanitário"
+      }
+    },
+    "2022": {
+      "tabela": "6805",
+      "endpoint": "https://apisidra.ibge.gov.br/values/t/6805/n6/3300209,3300704,3301876,3305208/p/all/v/all/c11558/all?formato=json",
+      "arquivo": "C:\\Users\\LUCIANO\\Documents\\ChatGPT\\DISSERTAÇÃO - DANIEL\\data\\raw\\ibge\\sidra_t6805_esgotamento_2022.json",
+      "linhas_incluindo_cabecalho": 81,
+      "cabecalho": {
+        "NC": "Nível Territorial (Código)",
+        "NN": "Nível Territorial",
+        "MC": "Unidade de Medida (Código)",
+        "MN": "Unidade de Medida",
+        "V": "Valor",
+        "D1C": "Município (Código)",
+        "D1N": "Município",
+        "D2C": "Ano (Código)",
+        "D2N": "Ano",
+        "D3C": "Variável (Código)",
+        "D3N": "Variável",
+        "D4C": "Tipo de esgotamento sanitário (Código)",
+        "D4N": "Tipo de esgotamento sanitário"
+      }
+    }
+  }
+}

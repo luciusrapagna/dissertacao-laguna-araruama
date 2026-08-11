@@ -1,0 +1,1 @@
+{"kind":"table","sheet":"Resumo_QC","address":"A1:B9","rows":9,"cols":2,"values":[["indicador","valor"],["Total de registros",1988],["Registros para revisar",109],["Duplicatas analiticas",0],["Valores censurados",683],["Limites zero",18],["Unidades para revisar",0],["Fora da faixa fisica",0],["Outliers IQR para revisar",91]]}
